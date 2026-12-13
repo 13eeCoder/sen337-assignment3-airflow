@@ -1,0 +1,10 @@
+airflow.db
+airflow.cfg
+webserver_config.py
+logs/
+__pycache__/
+*.pyc
+.env
+venv/
+data/
+docker-compose.yaml
